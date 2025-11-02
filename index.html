@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Интерактивный YouTube Плеер</title>
+    <!-- Подключаем наш CSS файл -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Вот здесь начинается та часть, которую я давал раньше -->
+    <div class="container">
+        <h2>Интерактивный плеер</h2>
+        <div class="input-area">
+            <input type="text" id="youtube-url" placeholder="Вставьте любую ссылку на YouTube сюда...">
+            <button id="update-btn">Показать</button>
+        </div>
+        <p id="status-message">Плеер готов. Ожидание ссылки...</p>
+        <button id="fullscreen-btn">На весь экран</button>
+        <iframe 
+            id="yt-player" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Подключаем наш JavaScript файл в самом конце -->
+    <script src="script.js"></script>
+
+</body>
+</html>
